@@ -9898,6 +9898,104 @@
       },
       "weight": 1.0,
       "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended MTD did not pay -0.6% (exit: time).",
+        "thesis_correct": false,
+        "execution_quality": "clean",
+        "symbol": "MTD",
+        "as_of": "2026-12-01",
+        "pnl_pct": -0.56,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended TMO paid +0.2% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "TMO",
+        "as_of": "2026-12-01",
+        "pnl_pct": 0.16,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended ACN did not pay -7.7% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "ACN",
+        "as_of": "2026-12-01",
+        "pnl_pct": -7.68,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended HAS did not pay -5.2% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "HAS",
+        "as_of": "2026-12-01",
+        "pnl_pct": -5.21,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended PTC paid +0.4% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "PTC",
+        "as_of": "2026-12-01",
+        "pnl_pct": 0.45,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "stated convictions run ~24pp ABOVE the realized win rate (43% over 525 scored calls) - treat conviction as optimistic and demand more confirmation before sizing up",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-01",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "hidden-gem picks are NOT paying (38% of 130 scored) - demand stronger confirmation before trusting this lens",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-01",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
     }
   ],
   "outcomes": [
@@ -14060,6 +14158,46 @@
       "pnl_pct": -7.63,
       "reason": "stop",
       "as_of": "2026-11-27"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "MTD",
+      "conviction": 0.67,
+      "pnl_pct": -0.56,
+      "reason": "time",
+      "as_of": "2026-12-01"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "TMO",
+      "conviction": 0.67,
+      "pnl_pct": 0.16,
+      "reason": "time",
+      "as_of": "2026-12-01"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "ACN",
+      "conviction": 0.67,
+      "pnl_pct": -7.68,
+      "reason": "stop",
+      "as_of": "2026-12-01"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "HAS",
+      "conviction": 0.67,
+      "pnl_pct": -5.21,
+      "reason": "stop",
+      "as_of": "2026-12-01"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "PTC",
+      "conviction": 0.67,
+      "pnl_pct": 0.45,
+      "reason": "time",
+      "as_of": "2026-12-01"
     }
   ]
 }
