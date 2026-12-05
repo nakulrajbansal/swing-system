@@ -12732,5 +12732,43 @@
     "status": "open",
     "hidden_gem": true,
     "moat_stance": "bullish"
+  },
+  {
+    "id": "2026-12-05:MTD:screen-sp500",
+    "date": "2026-12-05",
+    "symbol": "MTD",
+    "action": "buy",
+    "sector": "Health Care",
+    "entry": 1711.17,
+    "stop": 1624.31,
+    "target": 1884.9,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2026-12-18",
+    "thesis": "Confluence of price within 3% of its 52-week high; +50% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
+  },
+  {
+    "id": "2026-12-05:PTC:screen-sp500",
+    "date": "2026-12-05",
+    "symbol": "PTC",
+    "action": "buy",
+    "sector": "Information Technology",
+    "entry": 196.5,
+    "stop": 194.11,
+    "target": 201.28,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2026-12-18",
+    "thesis": "Confluence of price within 0% of its 52-week high; +44% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
   }
 ]
