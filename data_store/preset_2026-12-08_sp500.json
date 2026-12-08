@@ -1,0 +1,1 @@
+{"name": "discovery", "board": {"base": {"total": 10.9, "sharpe": 2.63}, "timing": {"total": 9.7, "sharpe": 2.23}, "discovery": {"total": 18.6, "sharpe": 2.8}, "defensive": {"total": 15.1, "sharpe": 7.95}}}
