@@ -10304,6 +10304,48 @@
       },
       "weight": 1.0,
       "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended MCK paid +0.6% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "MCK",
+        "as_of": "2026-12-11",
+        "pnl_pct": 0.55,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended CAH did not pay -4.4% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "CAH",
+        "as_of": "2026-12-11",
+        "pnl_pct": -4.37,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "stated convictions run ~24pp ABOVE the realized win rate (43% over 543 scored calls) - treat conviction as optimistic and demand more confirmation before sizing up",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-11",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
     }
   ],
   "outcomes": [
@@ -14634,6 +14676,22 @@
       "pnl_pct": -0.12,
       "reason": "time",
       "as_of": "2026-12-10"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "MCK",
+      "conviction": 0.67,
+      "pnl_pct": 0.55,
+      "reason": "time",
+      "as_of": "2026-12-11"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "CAH",
+      "conviction": 0.67,
+      "pnl_pct": -4.37,
+      "reason": "stop",
+      "as_of": "2026-12-11"
     }
   ]
 }
