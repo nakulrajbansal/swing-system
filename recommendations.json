@@ -12671,9 +12671,13 @@
     "thesis": "Confluence of price within 6% of its 52-week high; +53% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": false,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -5.94,
+    "outcome": "time",
+    "evaluated_on": "2026-12-16",
+    "excess_pct": -0.29
   },
   {
     "id": "2026-12-03:MTD:screen-sp500",
@@ -12690,9 +12694,13 @@
     "thesis": "Confluence of price within 4% of its 52-week high; +43% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": false,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -2.02,
+    "outcome": "time",
+    "evaluated_on": "2026-12-16",
+    "excess_pct": 3.63
   },
   {
     "id": "2026-12-04:MTD:screen-sp500",
@@ -13054,5 +13062,43 @@
     "status": "open",
     "hidden_gem": false,
     "moat_stance": "bullish"
+  },
+  {
+    "id": "2026-12-16:REGN:screen-sp500",
+    "date": "2026-12-16",
+    "symbol": "REGN",
+    "action": "buy",
+    "sector": "Health Care",
+    "entry": 1034.47,
+    "stop": 980.12,
+    "target": 1143.16,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2026-12-29",
+    "thesis": "Confluence of price within 2% of its 52-week high; +69% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "neutral"
+  },
+  {
+    "id": "2026-12-16:MTD:screen-sp500",
+    "date": "2026-12-16",
+    "symbol": "MTD",
+    "action": "buy",
+    "sector": "Health Care",
+    "entry": 1663.44,
+    "stop": 1581.26,
+    "target": 1827.8,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2026-12-29",
+    "thesis": "Confluence of price within 6% of its 52-week high; +44% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "neutral"
   }
 ]
