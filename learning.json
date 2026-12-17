@@ -10458,6 +10458,104 @@
       },
       "weight": 1.0,
       "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended MTD did not pay -5.2% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "MTD",
+        "as_of": "2026-12-17",
+        "pnl_pct": -5.22,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended RVTY did not pay -6.7% (exit: time).",
+        "thesis_correct": false,
+        "execution_quality": "clean",
+        "symbol": "RVTY",
+        "as_of": "2026-12-17",
+        "pnl_pct": -6.72,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended ALLE did not pay -4.3% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "ALLE",
+        "as_of": "2026-12-17",
+        "pnl_pct": -4.32,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended PTC did not pay -0.1% (exit: time).",
+        "thesis_correct": false,
+        "execution_quality": "clean",
+        "symbol": "PTC",
+        "as_of": "2026-12-17",
+        "pnl_pct": -0.1,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended ACN did not pay -8.3% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "ACN",
+        "as_of": "2026-12-17",
+        "pnl_pct": -8.3,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "stated convictions run ~24pp ABOVE the realized win rate (43% over 554 scored calls) - treat conviction as optimistic and demand more confirmation before sizing up",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-17",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "hidden-gem picks are NOT paying (38% of 131 scored) - demand stronger confirmation before trusting this lens",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-17",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
     }
   ],
   "outcomes": [
@@ -14852,6 +14950,46 @@
       "pnl_pct": -2.02,
       "reason": "time",
       "as_of": "2026-12-16"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "MTD",
+      "conviction": 0.67,
+      "pnl_pct": -5.22,
+      "reason": "stop",
+      "as_of": "2026-12-17"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "RVTY",
+      "conviction": 0.67,
+      "pnl_pct": -6.72,
+      "reason": "time",
+      "as_of": "2026-12-17"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "ALLE",
+      "conviction": 0.67,
+      "pnl_pct": -4.32,
+      "reason": "stop",
+      "as_of": "2026-12-17"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "PTC",
+      "conviction": 0.67,
+      "pnl_pct": -0.1,
+      "reason": "time",
+      "as_of": "2026-12-17"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "ACN",
+      "conviction": 0.67,
+      "pnl_pct": -8.3,
+      "reason": "stop",
+      "as_of": "2026-12-17"
     }
   ]
 }

@@ -12717,9 +12717,13 @@
     "thesis": "Confluence of price within 4% of its 52-week high; +47% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": false,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -5.22,
+    "outcome": "stop",
+    "evaluated_on": "2026-12-17",
+    "excess_pct": 0.2
   },
   {
     "id": "2026-12-04:RVTY:screen-sp500",
@@ -12736,9 +12740,13 @@
     "thesis": "Confluence of +59% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": false,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -6.72,
+    "outcome": "time",
+    "evaluated_on": "2026-12-17",
+    "excess_pct": -1.3
   },
   {
     "id": "2026-12-04:ALLE:screen-sp500",
@@ -12755,9 +12763,13 @@
     "thesis": "Confluence of price within 0% of its 52-week high; +49% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": false,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -4.32,
+    "outcome": "stop",
+    "evaluated_on": "2026-12-17",
+    "excess_pct": 1.1
   },
   {
     "id": "2026-12-04:PTC:screen-sp500",
@@ -12774,9 +12786,13 @@
     "thesis": "Confluence of price within 0% of its 52-week high; +44% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": false,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -0.1,
+    "outcome": "time",
+    "evaluated_on": "2026-12-17",
+    "excess_pct": 5.32
   },
   {
     "id": "2026-12-04:ACN:screen-sp500",
@@ -12793,9 +12809,13 @@
     "thesis": "Confluence of +43% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
     "setup_type": "confluence_swing",
     "source": "screen-sp500",
-    "status": "open",
+    "status": "evaluated",
     "hidden_gem": true,
-    "moat_stance": "bullish"
+    "moat_stance": "bullish",
+    "return_pct": -8.3,
+    "outcome": "stop",
+    "evaluated_on": "2026-12-17",
+    "excess_pct": -2.88
   },
   {
     "id": "2026-12-05:MTD:screen-sp500",
@@ -13100,5 +13120,43 @@
     "status": "open",
     "hidden_gem": false,
     "moat_stance": "neutral"
+  },
+  {
+    "id": "2026-12-17:CBOE:screen-sp500",
+    "date": "2026-12-17",
+    "symbol": "CBOE",
+    "action": "buy",
+    "sector": "Financials",
+    "entry": 373.74,
+    "stop": 351.86,
+    "target": 417.5,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2026-12-30",
+    "thesis": "Confluence of price within 4% of its 52-week high; +48% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
+  },
+  {
+    "id": "2026-12-17:SN:screen-sp500",
+    "date": "2026-12-17",
+    "symbol": "SN",
+    "action": "buy",
+    "sector": "Consumer Discretionary",
+    "entry": 243.33,
+    "stop": 224.49,
+    "target": 281.01,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2026-12-30",
+    "thesis": "Confluence of +82% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
   }
 ]
