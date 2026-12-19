@@ -13204,5 +13204,43 @@
     "status": "open",
     "hidden_gem": false,
     "moat_stance": "bullish"
+  },
+  {
+    "id": "2026-12-19:CBOE:screen-sp500",
+    "date": "2026-12-19",
+    "symbol": "CBOE",
+    "action": "buy",
+    "sector": "Financials",
+    "entry": 370.69,
+    "stop": 348.63,
+    "target": 414.8,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2027-01-05",
+    "thesis": "Confluence of price within 5% of its 52-week high; +45% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
+  },
+  {
+    "id": "2026-12-19:SN:screen-sp500",
+    "date": "2026-12-19",
+    "symbol": "SN",
+    "action": "buy",
+    "sector": "Consumer Discretionary",
+    "entry": 253.02,
+    "stop": 235.17,
+    "target": 288.73,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2027-01-05",
+    "thesis": "Confluence of price within 4% of its 52-week high; +88% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
   }
 ]
