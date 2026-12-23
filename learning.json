@@ -10668,6 +10668,48 @@
       },
       "weight": 1.0,
       "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended MTD paid +1.1% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "MTD",
+        "as_of": "2026-12-23",
+        "pnl_pct": 1.07,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended LH paid +0.6% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "LH",
+        "as_of": "2026-12-23",
+        "pnl_pct": 0.64,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "stated convictions run ~24pp ABOVE the realized win rate (43% over 562 scored calls) - treat conviction as optimistic and demand more confirmation before sizing up",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-23",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
     }
   ],
   "outcomes": [
@@ -15150,6 +15192,22 @@
       "pnl_pct": 4.52,
       "reason": "time",
       "as_of": "2026-12-22"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "MTD",
+      "conviction": 0.67,
+      "pnl_pct": 1.07,
+      "reason": "time",
+      "as_of": "2026-12-23"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "LH",
+      "conviction": 0.67,
+      "pnl_pct": 0.64,
+      "reason": "time",
+      "as_of": "2026-12-23"
     }
   ]
 }
