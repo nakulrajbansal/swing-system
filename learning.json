@@ -10752,6 +10752,104 @@
       },
       "weight": 1.0,
       "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended MTD paid +1.4% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "MTD",
+        "as_of": "2026-12-28",
+        "pnl_pct": 1.41,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended HAS did not pay -5.6% (exit: stop).",
+        "thesis_correct": false,
+        "execution_quality": "stopped",
+        "symbol": "HAS",
+        "as_of": "2026-12-28",
+        "pnl_pct": -5.61,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended REGN paid +2.9% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "REGN",
+        "as_of": "2026-12-29",
+        "pnl_pct": 2.92,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended PTC paid +0.3% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "PTC",
+        "as_of": "2026-12-29",
+        "pnl_pct": 0.33,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended REGN paid +1.7% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "REGN",
+        "as_of": "2026-12-29",
+        "pnl_pct": 1.71,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended MTD paid +1.4% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "MTD",
+        "as_of": "2026-12-29",
+        "pnl_pct": 1.44,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "stated convictions run ~24pp ABOVE the realized win rate (43% over 570 scored calls) - treat conviction as optimistic and demand more confirmation before sizing up",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-29",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
     }
   ],
   "outcomes": [
@@ -15266,6 +15364,54 @@
       "pnl_pct": -2.27,
       "reason": "time",
       "as_of": "2026-12-24"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "MTD",
+      "conviction": 0.67,
+      "pnl_pct": 1.41,
+      "reason": "time",
+      "as_of": "2026-12-28"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "HAS",
+      "conviction": 0.67,
+      "pnl_pct": -5.61,
+      "reason": "stop",
+      "as_of": "2026-12-28"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "REGN",
+      "conviction": 0.67,
+      "pnl_pct": 2.92,
+      "reason": "time",
+      "as_of": "2026-12-29"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "PTC",
+      "conviction": 0.67,
+      "pnl_pct": 0.33,
+      "reason": "time",
+      "as_of": "2026-12-29"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "REGN",
+      "conviction": 0.67,
+      "pnl_pct": 1.71,
+      "reason": "time",
+      "as_of": "2026-12-29"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "MTD",
+      "conviction": 0.67,
+      "pnl_pct": 1.44,
+      "reason": "time",
+      "as_of": "2026-12-29"
     }
   ]
 }

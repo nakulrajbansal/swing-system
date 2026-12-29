@@ -1,0 +1,1 @@
+{"name": "timing", "board": {"base": {"total": -1.5, "sharpe": -0.03}, "timing": {"total": 1.3, "sharpe": 0.29}, "discovery": {"total": -5.7, "sharpe": -0.31}, "defensive": {"total": -2.8, "sharpe": -0.21}}}
