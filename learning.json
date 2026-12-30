@@ -10850,6 +10850,48 @@
       },
       "weight": 1.0,
       "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended CBOE paid +3.1% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "CBOE",
+        "as_of": "2026-12-30",
+        "pnl_pct": 3.1,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "recommended SN paid +0.0% (exit: time).",
+        "thesis_correct": true,
+        "execution_quality": "clean",
+        "symbol": "SN",
+        "as_of": "2026-12-30",
+        "pnl_pct": 0.04,
+        "conviction": 0.67
+      },
+      "weight": 1.0,
+      "human_reviewed": true
+    },
+    {
+      "lesson": {
+        "setup_type": "confluence_swing",
+        "lesson": "stated convictions run ~24pp ABOVE the realized win rate (43% over 572 scored calls) - treat conviction as optimistic and demand more confirmation before sizing up",
+        "thesis_correct": false,
+        "execution_quality": "curated",
+        "symbol": "",
+        "as_of": "2026-12-30",
+        "pnl_pct": 0.0,
+        "conviction": 0.0
+      },
+      "weight": 1.0,
+      "human_reviewed": true
     }
   ],
   "outcomes": [
@@ -15412,6 +15454,22 @@
       "pnl_pct": 1.44,
       "reason": "time",
       "as_of": "2026-12-29"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "CBOE",
+      "conviction": 0.67,
+      "pnl_pct": 3.1,
+      "reason": "time",
+      "as_of": "2026-12-30"
+    },
+    {
+      "setup_type": "confluence_swing",
+      "symbol": "SN",
+      "conviction": 0.67,
+      "pnl_pct": 0.04,
+      "reason": "time",
+      "as_of": "2026-12-30"
     }
   ]
 }
