@@ -13933,5 +13933,43 @@
     "status": "open",
     "hidden_gem": false,
     "moat_stance": "bullish"
+  },
+  {
+    "id": "2027-01-02:REGN:screen-sp500",
+    "date": "2027-01-02",
+    "symbol": "REGN",
+    "action": "buy",
+    "sector": "Health Care",
+    "entry": 1026.73,
+    "stop": 981.54,
+    "target": 1117.11,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2027-01-15",
+    "thesis": "Confluence of price within 3% of its 52-week high; +58% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
+  },
+  {
+    "id": "2027-01-02:BIIB:screen-sp500",
+    "date": "2027-01-02",
+    "symbol": "BIIB",
+    "action": "buy",
+    "sector": "Health Care",
+    "entry": 302.69,
+    "stop": 286.87,
+    "target": 334.33,
+    "conviction": 0.67,
+    "hold_days": 10,
+    "exit_by": "2027-01-15",
+    "thesis": "Confluence of price within 2% of its 52-week high; +45% 6-month momentum suggests under-reaction; expect continuation/drift over the 2-20 day window.",
+    "setup_type": "confluence_swing",
+    "source": "screen-sp500",
+    "status": "open",
+    "hidden_gem": false,
+    "moat_stance": "bullish"
   }
 ]
